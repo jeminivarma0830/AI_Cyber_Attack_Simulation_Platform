@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Cyber Attack Simulation Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>AI Cyber Attack Simulation Platform</h1>
+<p>Interactive Cybersecurity Learning Dashboard</p>
+</header>
+
+<div class="container">
+<div class="cards">
+<button onclick="simulate('phishing')">Simulate Phishing</button>
+<button onclick="simulate('ddos')">Simulate DDoS</button>
+<button onclick="simulate('malware')">Simulate Malware</button>
+</div>
+
+<div class="panel">
+<h2>Simulation Output</h2>
+<p id="output">Choose a scenario to begin.</p>
+</div>
+
+<div class="panel">
+<h2>AI Vulnerability Explanation</h2>
+<p id="ai">AI analysis will appear here.</p>
+</div>
+
+<div class="panel">
+<h2>Risk Score Dashboard</h2>
+<div class="score" id="score">0</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
